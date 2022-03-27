@@ -1,0 +1,1 @@
+Türkiye'nin en büyük [kalem parfum](https://bmparfum.net/) üretim ve toptan satış firması olan Turan Kozmetik B&M markamız ile 81 ilde faaliyetlerine devam etmektedir. Ürün çeşitlerimiz olarak oda kokusu, kadın parfüm, erkek parfüm, kolonya ve araç kokusu üretimimiz devam etmektedir. Showroom ve ürün çeşitliliğimiz için istoç şubemizi ziyaret edebilirsiniz.
